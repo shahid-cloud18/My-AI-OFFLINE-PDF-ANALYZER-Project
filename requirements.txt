@@ -1,0 +1,10 @@
+
+streamlit
+pymupdf
+pandas
+nltk
+scikit-learn
+chromadb
+uuid
+requests
+sentence-transformers
